@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "titulo": "Impresión, sol naciente",
+    "autor": "Claude Monet",
+    "tecnica": "Óleo",
+    "estilo": "Impresionismo",
+    "anio": "1872",
+    "precio": 120000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/59/Monet_-_Impression%2C_Sunrise.jpg",
+    "url": "https://es.wikipedia.org/wiki/Impresionismo"
+  },
+  {
+    "id": 2,
+    "titulo": "El nacimiento de Venus",
+    "autor": "Sandro Botticelli",
+    "tecnica": "Témpera",
+    "estilo": "Renacimiento",
+    "anio": "1485",
+    "precio": 250000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/1920px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+    "url": "https://es.wikipedia.org/wiki/El_nacimiento_de_Venus_(Botticelli)"
+  },
+  {
+    "id": 3,
+    "titulo": "Saturno devorando a su hijo",
+    "autor": "Francisco de Goya",
+    "tecnica": "Óleo",
+    "estilo": "Romanticismo",
+    "anio": "1820",
+    "precio": 300000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg/800px-Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg",
+    "url": "https://es.wikipedia.org/wiki/Francisco_de_Goya"
+  },
+  {
+    "id": 4,
+    "titulo": "La Gioconda",
+    "autor": "Leonardo da Vinci",
+    "tecnica": "Óleo",
+    "estilo": "Renacimiento",
+    "anio": "1503",
+    "precio": 450000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/800px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+    "url": "https://es.wikipedia.org/wiki/Leonardo_da_Vinci"
+  },
+  {
+    "id": 5,
+    "titulo": "Guernica",
+    "autor": "Pablo Picasso",
+    "tecnica": "Óleo",
+    "estilo": "Cubismo",
+    "anio": "1937",
+    "precio": 380000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/7/74/PicassoGuernica.jpg",
+    "url": "https://es.wikipedia.org/wiki/Pablo_Picasso"
+  },
+  {
+    "id": 6,
+    "titulo": "La noche estrellada",
+    "autor": "Vincent van Gogh",
+    "tecnica": "Óleo",
+    "estilo": "Postimpresionismo",
+    "anio": "1889",
+    "precio": 320000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "url": "https://es.wikipedia.org/wiki/Vincent_van_Gogh"
+  },
+  {
+    "id": 7,
+    "titulo": "El grito",
+    "autor": "Edvard Munch",
+    "tecnica": "Óleo, temple y pastel",
+    "estilo": "Expresionismo",
+    "anio": "1893",
+    "precio": 290000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/f/f4/The_Scream.jpg",
+    "url": "https://es.wikipedia.org/wiki/El_grito"
+  },
+  {
+    "id": 8,
+    "titulo": "La persistencia de la memoria",
+    "autor": "Salvador Dalí",
+    "tecnica": "Óleo",
+    "estilo": "Surrealismo",
+    "anio": "1931",
+    "precio": 275000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg",
+    "url": "https://es.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+  },
+  {
+    "id": 9,
+    "titulo": "Las meninas",
+    "autor": "Diego Velázquez",
+    "tecnica": "Óleo",
+    "estilo": "Barroco",
+    "anio": "1656",
+    "precio": 410000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/1280px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+    "url": "https://es.wikipedia.org/wiki/Las_meninas"
+  },
+  {
+    "id": 10,
+    "titulo": "El beso",
+    "autor": "Gustav Klimt",
+    "tecnica": "Óleo",
+    "estilo": "Modernismo",
+    "anio": "1907",
+    "precio": 310000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+    "url": "https://es.wikipedia.org/wiki/El_beso_(Klimt)"
+  },
+  {
+    "id": 11,
+    "titulo": "La creación de Adán",
+    "autor": "Miguel Ángel",
+    "tecnica": "Fresco",
+    "estilo": "Renacimiento",
+    "anio": "1512",
+    "precio": 330000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/1920px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
+    "url": "https://es.wikipedia.org/wiki/La_creaci%C3%B3n_de_Ad%C3%A1n"
+  },
+  {
+    "id": 12,
+    "titulo": "La joven de la perla",
+    "autor": "Johannes Vermeer",
+    "tecnica": "Óleo",
+    "estilo": "Barroco",
+    "anio": "1665",
+    "precio": 295000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Meisje_met_de_parel.jpg",
+    "url": "https://es.wikipedia.org/wiki/La_joven_de_la_perla"
+  },
+  {
+    "id": 13,
+    "titulo": "La ronda de noche",
+    "autor": "Rembrandt",
+    "tecnica": "Óleo",
+    "estilo": "Barroco",
+    "anio": "1642",
+    "precio": 360000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/1024px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
+    "url": "https://es.wikipedia.org/wiki/La_ronda_de_noche"
+  },
+  {
+    "id": 14,
+    "titulo": "La escuela de Atenas",
+    "autor": "Rafael",
+    "tecnica": "Fresco",
+    "estilo": "Renacimiento",
+    "anio": "1511",
+    "precio": 340000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/La_scuola_di_Atene.jpg/1280px-La_scuola_di_Atene.jpg",
+    "url": "https://es.wikipedia.org/wiki/La_escuela_de_atenas"
+  },
+  {
+    "id": 15,
+    "titulo": "La Libertad guiando al pueblo",
+    "autor": "Eugène Delacroix",
+    "tecnica": "Óleo",
+    "estilo": "Romanticismo",
+    "anio": "1830",
+    "precio": 350000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg/1280px-La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+    "url": "https://es.wikipedia.org/wiki/La_Libertad_guiando_al_pueblo"
+  },
+  {
+    "id": 16,
+    "titulo": "El jardín de las delicias",
+    "autor": "El Bosco",
+    "tecnica": "Óleo",
+    "estilo": "Renacimiento",
+    "anio": "1500",
+    "precio": 370000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution_2.jpg/1920px-The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution_2.jpg",
+    "url": "https://es.wikipedia.org/wiki/El_jard%C3%ADn_de_las_delicias"
+  },
+  {
+    "id": 17,
+    "titulo": "American Gothic",
+    "autor": "Grant Wood",
+    "tecnica": "Óleo",
+    "estilo": "Regionalismo",
+    "anio": "1930",
+    "precio": 285000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg/800px-Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg",
+    "url": "https://es.wikipedia.org/wiki/American_Gothic"
+  },
+  {
+    "id": 18,
+    "titulo": "Campbell's Soup Cans",
+    "autor": "Andy Warhol",
+    "tecnica": "Serigrafía",
+    "estilo": "Arte pop",
+    "anio": "1962",
+    "precio": 260000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg/1920px-Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg",
+    "url": "https://es.wikipedia.org/wiki/Andy_Warhol"
+  },
+  {
+    "id": 19,
+    "titulo": "La gran ola de Kanagawa",
+    "autor": "Katsushika Hokusai",
+    "tecnica": "Xilografía",
+    "estilo": "Ukiyo-e",
+    "anio": "1831",
+    "precio": 240000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Great_Wave_off_Kanagawa2.jpg/1280px-Great_Wave_off_Kanagawa2.jpg",
+    "url": "https://es.wikipedia.org/wiki/La_gran_ola_de_Kanagawa"
+  },
+  {
+    "id": 20,
+    "titulo": "El caminante sobre el mar de nubes",
+    "autor": "Caspar David Friedrich",
+    "tecnica": "Óleo",
+    "estilo": "Romanticismo",
+    "anio": "1818",
+    "precio": 255000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+    "url": "https://es.wikipedia.org/wiki/El_caminante_sobre_el_mar_de_nubes"
+  }
+]
